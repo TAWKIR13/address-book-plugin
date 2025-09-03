@@ -1,0 +1,80 @@
+/* Address Book Admin Styles */
+
+.address-book-list {
+    margin-top: 20px;
+}
+
+.address-book-list table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.address-book-list th,
+.address-book-list td {
+    padding: 8px 12px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+.address-book-list th {
+    background-color: #f9f9f9;
+    font-weight: 600;
+}
+
+.address-book-list tr:hover {
+    background-color: #f5f5f5;
+}
+
+.address-book-list .button {
+    margin-right: 5px;
+}
+
+.address-book-list .button-link-delete {
+    color: #a00;
+    border-color: #a00;
+}
+
+.address-book-list .button-link-delete:hover {
+    color: #dc3232;
+    border-color: #dc3232;
+}
+
+/* Form styles */
+.form-table th {
+    width: 200px;
+}
+
+.form-table input[type="text"],
+.form-table input[type="email"],
+.form-table input[type="tel"],
+.form-table textarea {
+    width: 100%;
+    max-width: 400px;
+}
+
+.form-table textarea {
+    resize: vertical;
+    min-height: 80px;
+}
+
+/* Success/Error messages */
+.notice {
+    margin: 15px 0;
+}
+
+/* Responsive design */
+@media screen and (max-width: 782px) {
+    .address-book-list table {
+        font-size: 12px;
+    }
+    
+    .address-book-list th,
+    .address-book-list td {
+        padding: 6px 8px;
+    }
+    
+    .address-book-list .button {
+        padding: 4px 8px;
+        font-size: 11px;
+    }
+} 

@@ -1,0 +1,104 @@
+/* Address Book Frontend Styles */
+
+.address-book-frontend {
+    margin: 20px 0;
+}
+
+.address-book-table {
+    width: 100%;
+    border-collapse: collapse;
+    border: 1px solid #ddd;
+    background-color: #fff;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.address-book-table th,
+.address-book-table td {
+    padding: 12px 15px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+.address-book-table th {
+    background-color: #f8f9fa;
+    font-weight: 600;
+    color: #333;
+    border-bottom: 2px solid #dee2e6;
+}
+
+.address-book-table tr:hover {
+    background-color: #f8f9fa;
+}
+
+.address-book-table tr:last-child td {
+    border-bottom: none;
+}
+
+/* Responsive table */
+@media screen and (max-width: 768px) {
+    .address-book-table {
+        font-size: 14px;
+    }
+    
+    .address-book-table th,
+    .address-book-table td {
+        padding: 8px 10px;
+    }
+    
+    /* Stack table on mobile */
+    .address-book-table,
+    .address-book-table thead,
+    .address-book-table tbody,
+    .address-book-table th,
+    .address-book-table td,
+    .address-book-table tr {
+        display: block;
+    }
+    
+    .address-book-table thead tr {
+        position: absolute;
+        top: -9999px;
+        left: -9999px;
+    }
+    
+    .address-book-table tr {
+        border: 1px solid #ccc;
+        margin-bottom: 10px;
+        padding: 10px;
+    }
+    
+    .address-book-table td {
+        border: none;
+        border-bottom: 1px solid #eee;
+        position: relative;
+        padding-left: 50%;
+        text-align: left;
+    }
+    
+    .address-book-table td:before {
+        content: attr(data-label) ": ";
+        position: absolute;
+        left: 6px;
+        width: 45%;
+        padding-right: 10px;
+        white-space: nowrap;
+        font-weight: bold;
+    }
+    
+    .address-book-table td:last-child {
+        border-bottom: none;
+    }
+}
+
+/* Print styles */
+@media print {
+    .address-book-table {
+        box-shadow: none;
+        border: 1px solid #000;
+    }
+    
+    .address-book-table th {
+        background-color: #f0f0f0 !important;
+        color: #000 !important;
+    }
+} 
